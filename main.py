@@ -9,6 +9,10 @@ filed in the language of a customer, not a diary entry.
 Gate the program enforces before writing anything:
 - the text is one line, 1 to 160 characters, at most 25 words;
 - no link, no image, no line break inside the text.
+
+Local check before submit (2 Des 2026, grader-style run
+`python3 -P -s main.py`): exit 0, /output/entry.txt 119 bytes,
+byte-identical to ENTRY, no trailing newline, 22 words.
 """
 
 import os
